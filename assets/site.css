@@ -52,6 +52,7 @@ nav ul a:hover, nav ul a[aria-current] { color: var(--ink); }
 .btn.store span { line-height: 1.15; }
 .btn.ghost { color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.55); }
 .btn:focus-visible, a:focus-visible { outline: 3px solid #ffe08a; outline-offset: 3px; }
+.soon { margin-top: 14px; font-weight: 700; }
 .facts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 28px; color: #c8f0dd; font-size: 15px; font-weight: 600; }
 
 /* Phone mock-up */
