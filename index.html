@@ -76,6 +76,37 @@
 </header>
 
 <main>
+  <section class="band film" id="video">
+    <div class="wrap">
+      <h2>See Carenta make a quote.</h2>
+      <p class="intro">From the customer's message to a booked trip, in 74 seconds.</p>
+      <div class="player">
+        <video id="film" controls playsinline preload="none" width="1920" height="1080" poster="assets/video/carenta-wide.jpg" src="assets/video/carenta-wide.mp4" aria-label="Carenta video: setting up a fleet, making a quote with tolls and extras, sharing it and booking the trip">
+          <track kind="captions" srclang="en" label="English" src="assets/video/carenta-en.vtt">
+          <a href="assets/video/carenta-wide.mp4">Watch the Carenta video</a>
+        </video>
+        <button class="play" type="button" aria-label="Play the Carenta video" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg></button>
+      </div>
+      <p class="note">Trips with several stops and the newer toll roads are coming in version 1.2.</p>
+    </div>
+    <script>
+      (function () {
+        var film = document.getElementById('film'), play = document.querySelector('.player .play');
+        // Phones get the tall version.
+        if (matchMedia('(max-width: 700px)').matches) {
+          film.width = 1080; film.height = 1920;
+          film.poster = 'assets/video/carenta-tall.jpg';
+          film.src = 'assets/video/carenta-tall.mp4';
+          film.classList.add('tall');
+        }
+        film.controls = false;
+        play.hidden = false;
+        play.addEventListener('click', function () { film.play(); film.focus(); });
+        film.addEventListener('play', function () { play.hidden = true; film.controls = true; });
+      })();
+    </script>
+  </section>
+
   <section class="band" id="pricing">
     <div class="wrap price-grid">
       <div>

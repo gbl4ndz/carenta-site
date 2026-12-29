@@ -76,6 +76,18 @@ nav ul a:hover, nav ul a[aria-current] { color: var(--ink); }
 .share { margin-top: 12px; background: #02a367; color: #fff; text-align: center; border-radius: 14px; padding: 14px; font-weight: 800; }
 .sample { color: #c8f0dd; font-size: 13px; text-align: center; padding: 10px 0 14px; }
 
+/* Video */
+.film .wrap { text-align: center; }
+.film h2, .film p { text-wrap: balance; }
+.film .intro { color: var(--soft); margin-top: 12px; }
+.player { position: relative; width: fit-content; max-width: 100%; margin: 32px auto 0; }
+.player video { display: block; width: 100%; max-width: 1000px; height: auto; aspect-ratio: 16 / 9; border-radius: 22px; background: var(--teal); box-shadow: 0 24px 60px rgba(10, 59, 63, 0.28); }
+.player video.tall { max-width: 340px; aspect-ratio: 9 / 16; }
+.player video:focus-visible, .play:focus-visible { outline: 3px solid #ffb84d; outline-offset: 3px; }
+.play { position: absolute; inset: 0; width: 100%; border: 0; padding: 0; border-radius: 22px; background: rgba(10, 59, 63, 0.08); color: var(--green-dark); cursor: pointer; display: grid; place-items: center; }
+.play[hidden] { display: none; }
+.play svg { width: 92px; height: 92px; padding: 24px 22px 24px 26px; border-radius: 50%; background: #fff; box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35); }
+
 /* How it's priced */
 .price-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(32px, 5vw, 64px); align-items: center; }
 .price-grid p.intro { color: var(--soft); margin-top: 16px; max-width: 32em; }
